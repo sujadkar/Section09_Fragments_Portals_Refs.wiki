@@ -19,6 +19,11 @@ We can bind ref to HTML Dom as shown in the following image
 ![image](https://user-images.githubusercontent.com/16307466/210313826-2da5c433-f4e6-4074-916d-7ff6789ceafa.png)
 
 
+Controlled vs Uncontrolled Components : 
+In the controlled component the form input element's values and mutations are **totally driven by event handlers** and the value of the input element is always inferred from the **state**. Suitable for a large project.
+
+Uncontrolled Components **don’t use any states** on input elements or any event handler. This type of component doesn’t care about an input element’s real-time value changes. By using Refs we can access HTML DOM elements. Suitable for a small project.
+
 
 **React Fragments:** A common pattern in React is for a component to return multiple elements. Fragments let you group a list of children without adding extra nodes to the DOM. In React, the component is a simple JS function that returns a value. 
 
